@@ -1,3 +1,4 @@
+import logging
 import os
 import re
 import time
@@ -6,6 +7,9 @@ from datetime import datetime
 from bs4 import BeautifulSoup
 from playwright.async_api import Page
 from playwright.async_api import TimeoutError as PlaywrightTimeoutError
+
+# Configurazione logging
+logger = logging.getLogger(__name__)
 
 PAGES_LOG_DIR = "./logs/pages"
 
